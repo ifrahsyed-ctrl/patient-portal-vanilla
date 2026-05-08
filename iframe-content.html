@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Resources</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: transparent;
+            margin: 0;
+            padding: 10px;
+            color: #1d1d1f;
+        }
+
+        .container {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 24px;
+            height: 100%;
+        }
+
+        h2 {
+            color: #1d1d1f;
+            font-size: 20px;
+            font-weight: 600;
+            margin-top: 0;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .resource-item {
+            margin: 16px 0;
+            padding: 16px;
+            background: #f5f5f7;
+            border-radius: 8px;
+            border-left: 4px solid #0071e3;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .resource-item:hover {
+            transform: translateX(5px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            background: #fff;
+        }
+
+        .resource-item strong {
+            color: #0071e3;
+            display: block;
+            margin-bottom: 6px;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .resource-item p {
+            margin: 0;
+            font-size: 14px;
+            color: #515154;
+            line-height: 1.5;
+        }
+
+        a {
+            color: #0071e3;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        a:hover {
+            color: #0077ED;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>📋 Medical Resources & Information</h2>
+        
+        <div class="resource-item">
+            <strong>Vaccination Information</strong>
+            <p>Keep your vaccinations up to date. Visit <a href="https://www.cdc.gov/vaccines/" target="_blank">CDC Vaccines</a> for more information.</p>
+        </div>
+        
+        <div class="resource-item">
+            <strong>COVID-19 Updates</strong>
+            <p>Stay informed about COVID-19 guidelines and recommendations at <a href="https://www.cdc.gov/coronavirus/" target="_blank">CDC COVID-19</a>.</p>
+        </div>
+        
+        <div class="resource-item">
+            <strong>Health Tips</strong>
+            <p>Maintain good health with regular check-ups, exercise, and a balanced diet. Consult your healthcare provider for personalized advice.</p>
+        </div>
+        
+        <div class="resource-item">
+            <strong>Emergency Services</strong>
+            <p>In case of emergency, call 911 or visit your nearest emergency room immediately.</p>
+        </div>
+    </div>
+</body>
+</html>

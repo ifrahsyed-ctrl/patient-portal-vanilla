@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    {
+      "id": "chickenpox",
+      "label": "Chicken Pox",
+      "name": "history"
+    },
+    {
+      "id": "measles",
+      "label": "Measles",
+      "name": "history"
+    },
+    {
+      "id": "covid19",
+      "label": "COVID-19",
+      "name": "history"
+    },
+    {
+      "id": "flu",
+      "label": "Flu",
+      "name": "history"
+    },
+    {
+      "id": "mumps",
+      "label": "Mumps",
+      "name": "history"
+    }
+  ]
+}
